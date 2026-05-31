@@ -1,0 +1,12 @@
+{
+  "name": "irkurt-alpha",
+  "version": "1.0.0",
+  "description": "Rede Social Irkurt - Versão Alpha | Desenvolvido por zyon.dev",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "zyon.dev",
+  "license": "MIT"
+}
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irkurt 🧡 | A rede social que todo mundo ama</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="sistema.js"></script>
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <div class="cabecalho">
+        <div>
+            <div class="logo" onclick="irPara('index.html')">Irkurt</div>
+            <div class="credito-topo">💜 Desenvolvido por: <b>zyon.dev</b></div>
+        </div>
+        <div class="nav-topo">
+            <a href="index.html">Início</a>
+            <a href="perfil.html">Meu Perfil</a>
+            <a href="comunidades.html">Comunidades</a>
+            <a href="amigos.html">Amigos</a>
+            <a href="recados.html">Recados</a>
+            <a href="login.html">Entrar</a>
+        </div>
+    </div>
+
+    <div class="barra-pesquisa">
+        <span>🔍</span>
+        <input type="text" placeholder="Pesquisar pessoas ou comunidades...">
+        <button class="botao">Ir</button>
+    </div>
+
+    <div class="container">
+        <!-- COLUNA ESQUERDA -->
+        <div class="coluna-esq">
+            <div class="caixa">
+                <div class="caixa-titulo">Seu Perfil</div>
+                <img class="foto-perfil" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+                <div class="status">✨ Eu sou feliz e estou aqui para fazer amigos!</div>
+                <div class="confiavel">🟢 Confiável</div>
+                <div class="legalidade">Legalidade: ⭐⭐⭐⭐⭐</div>
+                <div class="menu-lateral" style="margin-top:10px;">
+                    <a href="perfil.html">Editar meu perfil</a>
+                    <a href="perfil.html#fotos">Minhas fotos</a>
+                    <a href="amigos.html">Lista de amigos (128)</a>
+                    <a href="comunidades.html">Minhas comunidades (15)</a>
+                    <a href="perfil.html#visitas">Quem me visitou</a>
+                    <a href="temas.html">🎨 Mudar cores / Tema</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- COLUNA CENTRAL -->
+        <div class="coluna-centro">
+            <div class="caixa">
+                <div class="caixa-titulo">📨 Recados Recentes</div>
+                
+                <div class="recado">
+                    <div class="recado-topo"><a href="#">Maria_Silva</a> disse:</div>
+                    <p>Que saudade! Que bom que o Irkurt voltou, agora sim a internet é divertida de novo! 😃</p>
+                    <div style="font-size:11px; margin-top:4px; color:#666;">Hoje às 14:32 | <a href="#">Responder</a></div>
+                </div>
+
+                <div class="recado">
+                    <div class="recado-topo"><a href="#">Joao_Gamer</a> disse:</div>
+                    <p>Desenvolvido por zyon.dev? Tá sensacional, ficou melhor que o original! Parabéns! ✌️</p>
+                    <div style="font-size:11px; margin-top:4px; color:#666;">Ontem às 18:10 | <a href="#">Responder</a></div>
+                </div>
+
+                <div style="text-align:right; margin-top:10px;"><a href="recados.html">Ver todos os recados</a></div>
+            </div>
+
+            <div class="caixa">
+                <div class="caixa-titulo">🏆 Comunidades Populares</div>
+                
+                <div class="comunidade-item">
+                    <img class="comunidade-foto" src="https://cdn-icons-png.flaticon.com/512/1016/1016445.png">
+                    <div>
+                        <a href="#">Saudades de casa 🧡</a><br>
+                        <span style="font-size:11px;">1.250.000 membros | Nostalgia</span>
+                    </div>
+                </div>
+
+                <div class="comunidade-item">
+                    <img class="comunidade-foto" src="https://cdn-icons-png.flaticon.com/512/1828/1828665.png">
+                    <div>
+                        <a href="#">Fãs de Música Antiga 🎶</a><br>
+                        <span style="font-size:11px;">850.500 membros | Entretenimento</span>
+                    </div>
+                </div>
+
+                <div style="text-align:right; margin-top:10px;"><a href="comunidades.html">Ver todas</a></div>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA = ANÚNCIOS (SEU LUCRO) -->
+        <div class="coluna-dir" id="area-anuncios">
+            <!-- Anúncios carregados automaticamente -->
+        </div>
+    </div>
+
+    <div class="rodape">
+        © 2026 Irkurt - Todos os direitos reservados
+        <div class="credito-final">💜 Projeto desenvolvido por: zyon.dev 💜</div>
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,314 @@
+/* ==============================================
+   🔥 IRKURT - REDE SOCIAL
+   💜 DESENVOLVIDO POR: zyon.dev
+   🧡 Inspirado na melhor rede de todos os tempos
+   ============================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E8E8E8;
+    color: #333333;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+a {
+    color: #0000CC;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ---------- CABEÇALHO ORIGINAL ---------- */
+.cabecalho {
+    background-color: #ED2525;
+    color: white;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #990000;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    cursor: pointer;
+}
+
+.credito-topo {
+    font-size: 11px;
+    opacity: 0.9;
+}
+
+.nav-topo {
+    display: flex;
+    gap: 22px;
+    font-weight: bold;
+}
+
+.nav-topo a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-topo a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- BARRA DE PESQUISA ---------- */
+.barra-pesquisa {
+    background: #F0F0F0;
+    padding: 6px 15px;
+    border-bottom: 1px solid #D6D6D6;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.barra-pesquisa input {
+    border: 1px solid #999;
+    padding: 3px 6px;
+    width: 220px;
+    background: white;
+}
+
+/* ---------- CONTAINER PRINCIPAL ---------- */
+.container {
+    max-width: 1000px;
+    margin: 15px auto;
+    display: grid;
+    grid-template-columns: 200px 1fr 180px;
+    gap: 15px;
+}
+
+/* ---------- CAIXAS PADRÃO ---------- */
+.caixa {
+    background: white;
+    border: 1px solid #D6D6D6;
+    border-radius: 3px;
+    padding: 10px;
+    box-shadow: 1px 1px 0 rgba(0,0,0,0.05);
+    margin-bottom: 15px;
+}
+
+.caixa-titulo {
+    background-color: #ED2525;
+    color: white;
+    padding: 4px 8px;
+    font-weight: bold;
+    margin: -10px -10px 10px -10px;
+    font-size: 12px;
+}
+
+/* ---------- COLUNAS ---------- */
+.coluna-esq, .coluna-centro, .coluna-dir {
+    display: flex;
+    flex-direction: column;
+}
+
+.foto-perfil {
+    width: 100%;
+    aspect-ratio: 1/1;
+    border: 1px solid #CCC;
+    margin-bottom: 8px;
+    background: #f1f1f1;
+}
+
+.status {
+    font-size: 12px;
+    padding: 4px;
+    background: #F5F5F5;
+    border: 1px solid #EEE;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.menu-lateral a {
+    display: block;
+    padding: 3px 0;
+    border-bottom: 1px dotted #DDD;
+}
+
+.confiavel {
+    color: green;
+    font-weight: bold;
+}
+
+.legalidade {
+    color: #FF9900;
+}
+
+/* ---------- RECADOS E DEPOIMENTOS ---------- */
+.recado {
+    border: 1px solid #D6D6D6;
+    background: #F9F9F9;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 2px;
+}
+
+.recado-topo {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.depoimento {
+    border: 1px solid #C9E2FF;
+    background: #F4F9FF;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/* ---------- COMUNIDADES E AMIGOS ---------- */
+.comunidade-item, .amigo-item {
+    display: flex;
+    gap: 8px;
+    padding: 5px 0;
+    border-bottom: 1px dotted #DDD;
+    align-items: center;
+}
+
+.comunidade-foto, .amigo-foto {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #CCC;
+}
+
+.escala-amigos {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+/* ---------- ANÚNCIOS (SEU LUCRO) ---------- */
+.anuncio {
+    border: 1px solid #BBDDFF;
+    background: #F8FBFF;
+    padding: 8px;
+    text-align: center;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.anuncio-titulo {
+    font-weight: bold;
+    color: #0000CC;
+    margin-bottom: 4px;
+}
+
+.anuncio-img {
+    width: 100%;
+    height: 70px;
+    background: #EEE;
+    border: 1px solid #DDD;
+    margin: 5px 0;
+}
+
+/* ---------- FORMULÁRIOS E BOTÕES ---------- */
+.campo {
+    margin-bottom: 12px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.campo input, .campo textarea, .campo select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #999;
+    background: white;
+    font-family: Verdana;
+}
+
+.botao {
+    background: #ED2525;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.botao:hover {
+    background: #C01818;
+}
+
+.botao-google {
+    background: white;
+    color: #444;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-google::before {
+    content: "🔘";
+}
+
+/* ---------- TEMAS E PERSONALIZAÇÃO ---------- */
+.lista-temas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tema-opcao {
+    border: 2px solid transparent;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.tema-opcao.ativo {
+    border-color: #ED2525;
+    font-weight: bold;
+}
+
+/* ---------- RODAPÉ E CRÉDITOS ---------- */
+.rodape {
+    text-align: center;
+    font-size: 11px;
+    color: #666;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.credito-final {
+    margin-top: 5px;
+    font-weight: bold;
+    color: #ED2525;
+    font-size: 12px;
+}
+
+/* ---------- RESPONSIVO ---------- */
+@media(max-width:768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    .escala-amigos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
